@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="AliasCommand:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/AliasCommand_jar</output-path>
+    <root id="archive" name="AliasCommand.jar">
+      <element id="module-output" name="AliasCommand" />
+    </root>
+  </artifact>
+</component>
